@@ -1,0 +1,202 @@
+.aboutBackdrop {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+.about {
+  width: 50%;
+  height: 50%;
+  background-color: white;
+  border-radius: 20px;
+  display: flex;
+  transition: .3s
+}
+
+.aboutImg {
+  width: 40%;
+  height: 100%;
+  object-fit: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.aboutImg > img {
+  border-radius: 50%;
+  height: 60%;
+  object-fit: cover;
+  width: 75%;
+}
+
+.aboutInfo{
+  width: 53%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  animation: open .5s ease;
+}
+
+.aboutInfo > div{
+  background-color: rgb(51, 51, 51);
+  color: white;
+  width: 100%;
+  max-height: 30%;
+  border-radius: 10px;
+  margin: 10px 0;
+  padding: 0 10px;
+}
+
+.aboutInfo > div > p:nth-child(odd) {
+  font-size: 14px;
+}
+
+.aboutInfo > div > p:nth-child(2n) {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.aboutLinkName,
+.aboutName {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.aboutLinkName > div > p:nth-child(1),
+.aboutName > div > p:nth-child(1){
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.aboutLinkName > div > p:nth-child(2),
+.aboutLinkName > div > input:nth-child(2),
+.aboutName > div > p:nth-child(2),
+.aboutName > div > input:nth-child(2){
+    font-size: 25px;
+}
+
+.aboutLinkName > div > input:nth-child(2),
+.aboutName > div > input:nth-child(2){
+    width: 100%;
+    font-size: 25px;
+    border: none;
+    background-color: transparent;
+    color: white;
+    border-bottom: 1px solid white;
+    margin: 0 0 5px 0;
+}
+
+.changeAboutBtn {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.changeAboutBtn > .loader {
+    font-size: 20px;
+    animation: spinn .5s linear infinite;
+}
+
+.aboutLinkName > div > input:nth-child(2):focus,
+.aboutName > div > input:nth-child(2):focus{
+    outline: none;
+}
+
+.aboutLinkName > .icoN,
+.aboutName > .icoN{
+    height: 100%;
+    font-size: 20px;
+}
+
+
+.aboutMembers {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.aboutMembers > div > p:nth-child(1){
+  font-size: 14px !important;
+}
+
+.aboutMembers > div > p:nth-child(2){
+  font-size: 25px !important;
+}
+
+.aboutMembers > .icoN {
+  font-size: 25px;
+}
+
+.membersList {
+  height: 100%;
+  overflow-y: auto;
+}
+
+.member{
+  display: flex;
+  font-size: 20px;
+  padding: 5px 0;
+  margin: 2px 0;
+  transition: .2s;
+  border-radius: 20px;
+}
+
+.member:hover{
+  background-color: rgb(80, 80, 80);
+}
+
+.member > img {
+  width: 10%;
+  background-color: transparent;
+  border-radius: 50%;
+  margin: 0 10px 0 5px;
+}
+
+.member > p {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.member > p > .actioN {
+  margin: 0 10px 0 0;
+}
+
+.closeAbout{
+  font-size: 30px;
+  margin: 10px;
+}
+
+.closeAbout:hover {
+  cursor: pointer;
+}
+
+@keyframes close{
+  from{
+      transform: translateY(-100%);
+  }to{
+      transform: translateY(0%);
+  }
+}
+
+@keyframes open{
+  from{
+      transform: translateY(100%);
+  }to{
+      transform: translateY(0%);
+  }
+}
+
+@keyframes spinn {
+  100%{
+      rotate: 360deg;
+  }
+}

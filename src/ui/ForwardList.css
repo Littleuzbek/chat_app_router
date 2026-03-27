@@ -1,0 +1,118 @@
+.forwardList{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 1;
+}
+
+.forwardList::before{
+    z-index: -1;
+    content: '';
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    position: absolute;
+}
+
+.forwardList > div{
+    width: 30%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    overflow-y: auto;
+}
+
+.forwardList > div > div:nth-child(1){
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ForwardListAction{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.forwardingUser{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    transition: .5s;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.forwardingUser:hover{
+    background-color:#f1f1f1 ;
+}
+
+.forwardingUser > img {
+    width: 70px;
+    height: 60px;
+    border-radius: 50%;
+    margin: 0 5px;
+    object-fit: cover;
+}
+
+.forwardingName > p:nth-child(1){
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.ForwardListAction > button{
+    width: 40%;
+    height: 70%;
+    border-radius: 10px;
+    border: none;
+    transition: .3s;
+}
+
+.ForwardListAction > button:nth-child(1):hover{
+    background-color: rgb(199, 199, 199);
+}
+
+@media only screen and (max-width: 768px) {
+    .forwardList > div{
+        width: 90%;
+}
+}
+
+@media only screen and (min-width: 600px) and (max-width: 768px) {
+    .forwardList > div{
+        width: 80%;
+    }
+    .forwardingUser{
+        height: 80px;
+    } 
+    .forwardingUser > img{
+        height: 95%;
+        width: 85px;
+    }
+    .forwardingName > p:nth-child(1){
+        font-size: 25px;
+    }
+    .forwardingName > p:nth-child(2){
+        display: none;
+    }
+    .forwardingUser:hover{
+        background-color: transparent;
+    }
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1168px) {
+    .forwardList > div {
+        width: 35%;
+    }
+}

@@ -1,0 +1,24 @@
+.authentication {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("./assets/patternpad.jpeg");
+  background-size: contain;
+}
+
+.app {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+}
+
+.errorRoute {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

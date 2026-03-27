@@ -1,0 +1,122 @@
+.listContext {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  background-color: white;
+  box-shadow: 0 0px 10px black;
+  outline: none;
+  border: none;
+  position: absolute;
+  z-index: 2;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.listContext > div {
+  width: 100%;
+  padding: 10px;
+}
+
+.listContext > div:nth-last-child(1) {
+  color: red;
+}
+
+.listContext > div:hover {
+  background-color: #f1f1f1;
+}
+
+.listContextNight {
+  display: flex;
+  flex-direction: column;
+  width: 130px;
+  background-color: rgb(55, 54, 54);
+  box-shadow: 0 0px 10px white;
+  outline: none;
+  border: none;
+  position: absolute;
+  z-index: 2;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.listContextNight > div {
+  width: 100%;
+  padding: 10px;
+  color: white;
+}
+
+.listContextNight > div:nth-last-child(1) {
+  color: red !important;
+}
+
+.listContextNight > div:hover {
+  color: black;
+  background-color: rgb(225, 224, 224);
+}
+
+.messageContext {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: absolute;
+  z-index: 2;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+  overflow: hidden;
+}
+
+.messageContextNight {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: absolute;
+  z-index: 2;
+  background-color: rgb(55, 54, 54);
+  border-radius: 10px;
+  box-shadow: 0 0 10px white;
+  overflow: hidden;
+}
+
+.messageContext > div{
+  padding: 10px;
+  width: 100%;
+  color: black;
+}
+
+.messageContextNight > div{
+  padding: 10px;
+  width: 100%;
+  color: white;
+}
+
+.messageContext > div:hover {
+  background-color: #f1f1f1;
+}
+
+.messageContextNight > div:hover {
+  background-color: #f1f1f1;
+  color: black;
+}
+
+@media only screen and (min-width: 600px) and (max-width: 768px) {
+  .listContextNight,
+  .listContext {
+    width: 180px;
+    font-size: 25px;
+  }
+  .listContext > div:hover,
+  .listContextNight > div:hover {
+    background-color: transparent;
+  }
+  .messageContext,
+  .messageContextNight {
+    font-size: 25px;
+    font-weight: 500;
+  }
+  .messageContext > div:hover .messageContextNight > div:hover {
+    background-color: transparent;
+  }
+}
